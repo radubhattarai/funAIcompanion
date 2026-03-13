@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-community
+langchain-core
+python-dotenv
+groq
+httpx
+edge-tts
